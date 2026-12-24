@@ -1,5 +1,6 @@
 # 本地输出目录
 debate-outputs/
+review-outputs/
 
 # Python
 __pycache__/

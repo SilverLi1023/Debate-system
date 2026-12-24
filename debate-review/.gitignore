@@ -1,0 +1,16 @@
+# 本地复盘输出
+review-outputs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+
+# 编辑器与临时文件
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.log
